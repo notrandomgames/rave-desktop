@@ -1,6 +1,6 @@
 RAVE LICENCE
 
-Copyright (c) 2027 the Rave developer. All rights reserved.
+Copyright (c) 2027 notrandomgames ("the Rave developer"). All rights reserved.
 
 "Rave" here means this music player: its own code, design, artwork, logo and text. It does not mean the parts made by other people, which are covered under "Other people's work" below.
 
