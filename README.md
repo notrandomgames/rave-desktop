@@ -43,7 +43,10 @@
 ## Install
 
 1. Open [the newest version](../../releases/latest) and download `Rave-Setup-1.0.0.exe`.
-2. Run it. Rave isn't signed yet, so Windows may warn you about an unknown publisher.
+2. If Edge says the file "isn't commonly downloaded", open **Downloads** (Ctrl+J), click the three dots next to the file, then **Keep**, **Show more** and **Keep anyway**.
+3. Run it. If Windows says it protected your PC, click **More info**, then **Run anyway**.
+
+These warnings appear because Rave is new and isn't signed yet. Only continue if you downloaded it from this page. If Windows says it found a virus, or gives you no way to continue, stop there and don't turn off your protection.
 
 Rave looks for new versions by itself and installs them when you close it.
 
