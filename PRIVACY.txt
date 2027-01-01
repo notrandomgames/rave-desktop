@@ -1,0 +1,22 @@
+PRIVACY
+
+The short version: Rave has no ads and no tracking, and you don't need an account. The Rave developer never sees what you search for or play.
+
+What stays on your PC
+Your likes, playlists, listening history, settings, the song you were on, and the shape of songs you played (for the seek bar). You can clear your history in Settings. Removing Rave leaves this folder behind, so delete it yourself if you want it gone. Its place is shown in Settings under Your data.
+
+If you make an account
+Accounts are optional. Your likes, playlists and history are locked on your PC with a key made there, then saved on Rave's server so your other PCs can use them. The server runs at Cloudflare, a hosting company. The server cannot open them, and neither can the Rave developer. The server does know your username, when it is used, how big your library is, and your internet address while you are connected. It never gets your password or your recovery code. If you lose both, nobody can open your library again. Deleting your account in Settings removes it from the server right away. Cloudflare's own backup copies, which are just as locked, can last up to 30 days longer.
+
+Who Rave talks to
+Like any website you open, these services see your internet address and what was asked for. Their own privacy rules apply.
+
+- Online music services: your searches, the songs you play, mixes, and song pictures.
+- A lyrics service: the title and artist of a song, when you open the full screen player.
+- Rave's account server: only if you sign in, to save and load your locked library.
+- Spotify: only when you paste a Spotify link, to read the list of songs.
+- GitHub: a few times a day, to check for updates, and to download them.
+- Discord: only if you turn on Discord status. The Discord app on your PC is then given the song's title, artist, picture and timing, and shows them to people who can see your profile.
+
+Backups
+A backup is a plain file with your likes, playlists and history. It goes only where you save it. Anyone who has the file can read it.

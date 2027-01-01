@@ -1,0 +1,28 @@
+RAVE LICENCE
+
+Copyright (c) 2027 the Rave developer. All rights reserved.
+
+"Rave" here means this music player: its own code, design, artwork, logo and text. It does not mean the parts made by other people, which are covered under "Other people's work" below.
+
+What you may do
+- Install and use Rave for free, for yourself, on any number of your own devices.
+- Keep backup copies for yourself.
+
+What you may not do without written permission from the Rave developer
+- Copy, share, upload, sell, rent or sublicense Rave or any part of it.
+- Change Rave, or make another app or service from its code, design or artwork.
+- Take Rave apart to get at its source code, except where the law says you may even if a licence forbids it.
+- Use the Rave logo, artwork or look, or a name or design close enough to confuse people, for your own app, site, account or server.
+- Say or suggest that you made Rave, that you speak for it, or that your app is an official version of it.
+- Remove or change this licence or any credit.
+
+If you break these rules, your permission to use Rave ends and you must delete your copies.
+
+Other people's work
+Rave comes with software and fonts made by others, listed in resources/THIRD-PARTY.txt in the folder where Rave is installed. Each keeps its own licence. Nothing here limits the rights those licences give you, including the right to copy, change and share the parts that are under the GNU General Public License.
+
+Music
+Rave does not own, host or sell any music. Songs, pictures and lyrics belong to their owners and come from other services, whose own rules also apply to you. You are responsible for how you use them.
+
+No promises
+Rave is provided as it is, without any warranty. It may stop working at any time. As far as the law allows, the Rave developer is not responsible for any loss that comes from using it.
